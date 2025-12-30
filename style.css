@@ -1,0 +1,218 @@
+.page{
+  max-width: 1440px;   /* matches desktop design max */
+  margin: 0 auto;
+}
+
+.container{
+  max-width: 650px;    /* your content size */
+  margin: 0 auto;
+  padding: 16px;
+}
+
+
+@font-face {
+  font-family: 'Young Serif';
+  src: url('./assets/fonts/young-serif/YoungSerif-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-size:16px;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('./assets/fonts/outfit/static/Outfit-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-size:16px;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('./assets/fonts/outfit/static/Outfit-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-size:16px;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('./assets/fonts/outfit/static/Outfit-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-size:16px;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('./assets/fonts/outfit/static/Outfit-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-size:16px;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('./assets/fonts/outfit/static/Outfit-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-size:16px;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('./assets/fonts/outfit/static/Outfit-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-size:16px;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('./assets/fonts/outfit/static/Outfit-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-size:16px;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('./assets/fonts/outfit/static/Outfit-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-size:16px;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('./assets/fonts/outfit/static/Outfit-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-size:16px;
+  font-style: normal;
+  font-display: swap;
+}
+
+body{
+    padding:30px;
+    font-family:'Outfit';
+    font-weight: 400;
+     color: hsl(30, 10%, 34%);
+}
+img{
+    max-width: 100%;
+    border-radius: 20px;
+}
+h1{
+    font-family: 'Young Serif', 'Outfit';
+    font-weight: 100;
+    color:hsl(24, 5%, 18%);
+}
+.desc{
+    padding:10px;
+    padding-left:0;
+    padding-top:0;
+}
+h2{
+    color:hsl(332, 51%, 32%);
+}
+.prep{
+    padding:20px;
+    background-color: hsl(330, 100%, 98%);
+}
+.preplist li{
+    margin-bottom:10px;
+    padding-left:20px
+}
+.prepcont{
+    font-family:'Outfit';
+    font-weight: 500;
+}
+.ingredients{
+    padding:20px;
+    padding-top:0px;
+    padding-left:0px;
+    padding-bottom:10px;
+}
+.ingredients h2{
+    font-family:'Young Serif';
+    font-weight:100;
+    color:hsl(14, 45%, 36%);
+}
+.ing{
+    padding-left:25px;
+}
+.ing li{
+    padding-left:20px;
+    margin-bottom:10px;
+}
+.instru h2{
+    font-family: 'Young Serif';
+    font-weight:500;
+    color:hsl(14, 45%, 36%);
+}
+.instru ol{
+    padding-left:20px;
+}
+.instru li{
+    padding-left:8px;
+    padding-bottom:10px;
+}
+.ins{
+    font-family:'Outfit';
+    font-weight:600;
+}
+ol li::marker{
+    color:hsl(14, 45%, 36%);
+    font-family:'Outfit';
+    font-weight:600;
+}
+hr{
+    border:none;
+    border-top: 2px solid hsl(30, 18%, 87%);
+}
+.nutrition h2{
+    font-family: 'Young Serif';
+    font-weight:500;
+    color:hsl(14, 45%, 36%);
+}
+.nutrition table {
+  width: 100%;
+  border-collapse: collapse;  
+  margin-top: 10px;
+}
+
+.nutrition tr {
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.nutrition td {
+  padding: 14px 8px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 400;
+  color: hsl(30, 10%, 34%);
+}
+
+.nutrition .value {
+  font-weight: 700;
+  color: hsl(14, 45%, 36%);
+}
+
+.nutrition tr:last-child {
+  border-bottom: none;
+}
+.col{
+    font-family:'Outfit';
+    font-weight:700;
+    color:hsl(14, 45%, 36%);
+}
+.attribution{
+    padding-top:30px;
+}
